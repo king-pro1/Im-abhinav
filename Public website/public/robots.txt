@@ -1,0 +1,75 @@
+# Robots.txt for https://im-abhinav.site/
+# Full crawl permission for search engine crawlers, image spiders, and AI search engines
+
+User-agent: *
+Allow: /
+Allow: /svain-ai
+Allow: /projects/svain-ai
+Allow: /images/
+Allow: /assets/
+Allow: /downloads/
+Allow: /downloads/SVAIN-AI-Setup-1.0.0.exe
+Allow: /schema-seo.json
+Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /Balance%20Planner.apk
+Allow: /Game%20Hub2.0.apk
+Allow: /GameHub2.0.apk
+Allow: /GalleryClub-v1.0.0.apk
+
+# Major Search Engine Spiders
+User-agent: Googlebot
+Allow: /
+Allow: /images/
+
+User-agent: Googlebot-Image
+Allow: /images/
+Allow: /assets/
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# AI Crawlers & Answer Engines (AEO / GEO)
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: FacebookBot
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: Cohere-ai
+Allow: /
+
+Sitemap: https://im-abhinav.site/sitemap.xml

@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://im-abhinav.site/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://im-abhinav.site/images/Developer-image.jpeg</image:loc>
+      <image:title>Abhinav Kumar Singh — AI Developer, Full Stack Engineer and Author</image:title>
+      <image:caption>Official developer portrait of Abhinav Kumar Singh on im-abhinav.site</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://im-abhinav.site/images/faith_to_facts_cover.jpg</image:loc>
+      <image:title>FROM FAITH TO FACTS: My Journey from Religion to Atheism by Abhinav Kumar Singh</image:title>
+      <image:caption>Official cover artwork for FROM FAITH TO FACTS by Abhinav Kumar Singh</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://im-abhinav.site/images/not-marks-i-wrote-code.jpg</image:loc>
+      <image:title>NOT MARKS, I WROTE CODE by Abhinav Kumar Singh</image:title>
+      <image:caption>Official book cover for NOT MARKS, I WROTE CODE by Abhinav Kumar Singh</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://im-abhinav.site/images/svain-ai-icon.png</image:loc>
+      <image:title>SVAIN AI Official Windows Desktop App Icon</image:title>
+      <image:caption>Official icon for SVAIN AI local AI desktop workspace by Abhinav Kumar Singh</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://im-abhinav.site/favicon.png</image:loc>
+      <image:title>I am Abhinav Official Site Mark</image:title>
+      <image:caption>Brand logo mark for Abhinav Kumar Singh</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://im-abhinav.site/svain-ai</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.99</priority>
+    <image:image>
+      <image:loc>https://im-abhinav.site/images/svain-ai-icon.png</image:loc>
+      <image:title>SVAIN AI Official Windows Desktop Application Icon</image:title>
+      <image:caption>Official icon representing SVAIN AI (Small Versatile Adaptive Intelligence Network AI)</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://im-abhinav.site/images/svain-ai-banner.jpg</image:loc>
+      <image:title>SVAIN AI — Your AI. Your PC. Your Control. Local AI for Windows</image:title>
+      <image:caption>SVAIN AI Windows desktop workspace running Zoya Neural Core v3.5, SVAIN AI 2.14, and SVAIN AI 3.20 locally</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://im-abhinav.site/books</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.99</priority>
+    <image:image>
+      <image:loc>https://im-abhinav.site/images/faith_to_facts_cover.jpg</image:loc>
+      <image:title>FROM FAITH TO FACTS Book Cover — Abhinav Kumar Singh</image:title>
+      <image:caption>Digital edition cover of FROM FAITH TO FACTS: My Journey from Religion to Atheism</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://im-abhinav.site/images/not-marks-i-wrote-code.jpg</image:loc>
+      <image:title>NOT MARKS, I WROTE CODE Book Cover — Abhinav Kumar Singh</image:title>
+      <image:caption>Autobiography cover for NOT MARKS, I WROTE CODE: The True Story of a 14-Year-Old Self-Taught Architect</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://im-abhinav.site/images/cover_thumb.jpg</image:loc>
+      <image:title>NOT MARKS, I WROTE CODE Kotobee Library Thumbnail</image:title>
+      <image:caption>Official Kotobee Book 166710 cover thumbnail by Abhinav Kumar Singh</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://kotobee-live-private.s3.eu-west-2.amazonaws.com/data/books/f7d204449f/EPUB/OEBPS/images/cover_thumb.jpg</image:loc>
+      <image:title>FROM FAITH TO FACTS - Kotobee Book 169244 Free Online Reader</image:title>
+      <image:caption>Digital interactive edition of FROM FAITH TO FACTS by Abhinav Kumar Singh on Kotobee Library</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://im-abhinav.site/services</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.98</priority>
+    <image:image>
+      <image:loc>https://im-abhinav.site/images/Developer-image.jpeg</image:loc>
+      <image:title>Abhinav Kumar Singh — Full Stack, AI &amp; Automation Engineering Services</image:title>
+      <image:caption>Developer engineering services and annual maintenance plans by Abhinav Kumar Singh</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://im-abhinav.site/apps</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.96</priority>
+    <image:image>
+      <image:loc>https://im-abhinav.site/images/galleryclub-logo.png</image:loc>
+      <image:title>Gallery Club Official Android App Icon — Apple Photos for Android</image:title>
+      <image:caption>High-speed 60/120 FPS photo-first Android gallery APK by Abhinav Kumar Singh</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://im-abhinav.site/images/galleryclub-showcase.png</image:loc>
+      <image:title>Gallery Club Android App Interface Showcase</image:title>
+      <image:caption>Apple Photos inspired Jetpack Compose gallery interface on Android</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://im-abhinav.site/images/gamehub_logo.jpg</image:loc>
+      <image:title>GameHub 2.0 Official Android App Logo</image:title>
+      <image:caption>Instant HTML5 60FPS gaming platform APK by Abhinav Kumar Singh</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://im-abhinav.site/projects</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://im-abhinav.site/images/svain-ai-banner.jpg</image:loc>
+      <image:title>SVAIN AI — Local AI Desktop Workspace Project</image:title>
+      <image:caption>SVAIN AI Windows local AI application by Abhinav Kumar Singh</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://im-abhinav.site/images/svain-ai-icon.png</image:loc>
+      <image:title>SVAIN AI Official Application Icon</image:title>
+      <image:caption>Official SVAIN AI Windows icon in Abhinav Kumar Singh projects</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://im-abhinav.site/images/Developer-image.jpeg</image:loc>
+      <image:title>Abhinav Kumar Singh — Vive Link &amp; Projects Architecture</image:title>
+      <image:caption>Project showcase by Abhinav Kumar Singh</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://im-abhinav.site/projects/svain-ai</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.92</priority>
+    <image:image>
+      <image:loc>https://im-abhinav.site/images/svain-ai-banner.jpg</image:loc>
+      <image:title>SVAIN AI Architecture &amp; Case Study — Abhinav Kumar Singh</image:title>
+      <image:caption>SVAIN AI local desktop inference architecture by Abhinav Kumar Singh</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://im-abhinav.site/images/svain-ai-icon.png</image:loc>
+      <image:title>SVAIN AI Official Windows Application Icon</image:title>
+      <image:caption>SVAIN AI desktop project icon by Abhinav Kumar Singh</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://im-abhinav.site/experience</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.88</priority>
+  </url>
+  <url>
+    <loc>https://im-abhinav.site/achievements</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://im-abhinav.site/images/certificates/google-cloud-vision-api-badge.png</image:loc>
+      <image:title>Google Cloud Skill Badge: Analyze Images with the Cloud Vision API - Abhinav Kumar Singh</image:title>
+      <image:caption>Official Google Cloud Skills Boost credential awarded to Abhinav Kumar Singh for Cloud Vision API mastery</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://im-abhinav.site/images/certificates/google-cloud-speech-api-badge.png</image:loc>
+      <image:title>Google Cloud Skill Badge: Using the Google Cloud Speech API - Abhinav Kumar Singh</image:title>
+      <image:caption>Official Google Cloud Skills Boost credential awarded to Abhinav Kumar Singh for Cloud Speech API mastery</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://im-abhinav.site/images/certificates/2862026.png</image:loc>
+      <image:title>Recognition in Indie AI Development | Creator of Zoya AI - Abhinav Kumar Singh</image:title>
+      <image:caption>Indie AI development milestone for creator of Zoya AI awarded to Abhinav Kumar Singh</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://im-abhinav.site/images/certificates/github-cloud-developer-badge.png</image:loc>
+      <image:title>GitHub &amp; Cloud Developer Recognition — Abhinav Kumar Singh</image:title>
+      <image:caption>Verified developer recognition certificate for Abhinav Kumar Singh</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://im-abhinav.site/images/certificates/smart-india-hackathon-finalist.jpeg</image:loc>
+      <image:title>Smart India Hackathon Finalist Certificate - Abhinav Kumar Singh</image:title>
+      <image:caption>National AI-Driven Solutions &amp; Systems Development Finalist Certificate</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://im-abhinav.site/contact</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.82</priority>
+  </url>
+  <url>
+    <loc>https://im-abhinav.site/downloads/SVAIN-AI-Setup-1.0.0.exe</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.94</priority>
+    <image:image>
+      <image:loc>https://im-abhinav.site/images/svain-ai-icon.png</image:loc>
+      <image:title>SVAIN AI v1.0.0 Windows Installer Icon</image:title>
+      <image:caption>Official SVAIN AI Windows Setup v1.0.0 (.exe) by Abhinav Kumar Singh</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://im-abhinav.site/GalleryClub-v1.0.0.apk</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://im-abhinav.site/images/galleryclub-logo.png</image:loc>
+      <image:title>Gallery Club Official Android App Icon</image:title>
+      <image:caption>Gallery Club v1.0.0 APK by Abhinav Kumar Singh</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://im-abhinav.site/Game%20Hub2.0.apk</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://im-abhinav.site/images/gamehub_logo.jpg</image:loc>
+      <image:title>GameHub 2.0 Official Android App Logo</image:title>
+      <image:caption>GameHub 2.0 Android APK by Abhinav Kumar Singh</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://im-abhinav.site/Balance%20Planner.apk</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+</urlset>

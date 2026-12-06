@@ -1,0 +1,65 @@
+# ==============================================================================
+# Netlify Configuration — Domain Migration, Security Headers & SPA Routing
+# Primary Domain: https://im-abhinav.site
+# Legacy Netlify Domain: https://im-abhinav.netlify.app
+# Note: Domain-specific 301 redirects are ordered BEFORE the SPA fallback.
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# 1. HTTP Security Headers (Fixes OptiQra & SecurityHeaders.com 7 Issues)
+# ------------------------------------------------------------------------------
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains; preload"
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), browsing-topics=()"
+    X-XSS-Protection = "1; mode=block"
+    Content-Security-Policy = "upgrade-insecure-requests; default-src 'self' https: data: blob: 'unsafe-inline' 'unsafe-eval'; script-src 'self' https: 'unsafe-inline' 'unsafe-eval'; style-src 'self' https: 'unsafe-inline'; font-src 'self' https: data:; img-src 'self' https: data: blob:; connect-src 'self' https: wss:; media-src 'self' https: data: blob:; object-src 'none'; frame-ancestors 'none';"
+    Cross-Origin-Opener-Policy = "same-origin-allow-popups"
+
+# ------------------------------------------------------------------------------
+# 2. Domain Migration: 301 Permanent Redirects (Legacy Subdomain -> Primary Domain)
+# ------------------------------------------------------------------------------
+# HTTP requests on legacy Netlify subdomain -> Primary HTTPS domain
+[[redirects]]
+  from = "http://im-abhinav.netlify.app/*"
+  to = "https://im-abhinav.site/:splat"
+  status = 301
+  force = true
+
+# HTTPS requests on legacy Netlify subdomain -> Primary HTTPS domain
+[[redirects]]
+  from = "https://im-abhinav.netlify.app/*"
+  to = "https://im-abhinav.site/:splat"
+  status = 301
+  force = true
+
+# ------------------------------------------------------------------------------
+# 3. Canonical Subdomain: WWW -> Non-WWW Primary Domain
+# ------------------------------------------------------------------------------
+# HTTP www subdomain -> Primary non-www HTTPS domain
+[[redirects]]
+  from = "http://www.im-abhinav.site/*"
+  to = "https://im-abhinav.site/:splat"
+  status = 301
+  force = true
+
+# HTTPS www subdomain -> Primary non-www HTTPS domain
+[[redirects]]
+  from = "https://www.im-abhinav.site/*"
+  to = "https://im-abhinav.site/:splat"
+  status = 301
+  force = true
+
+# ------------------------------------------------------------------------------
+# 4. Single Page Application (SPA) Fallback
+# Must come LAST with force = false so real static assets & 301 rules work cleanly.
+# ------------------------------------------------------------------------------
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+  force = false

@@ -1,0 +1,11 @@
+# Netlify Domain Migration & SPA Routing Rules
+# 1. Legacy Netlify subdomain -> Primary domain (HTTP 301 Forced, preserves path & query params)
+http://im-abhinav.netlify.app/*    https://im-abhinav.site/:splat    301!
+https://im-abhinav.netlify.app/*   https://im-abhinav.site/:splat    301!
+
+# 2. WWW -> Non-WWW Primary domain (HTTP 301 Forced, preserves path & query params)
+http://www.im-abhinav.site/*       https://im-abhinav.site/:splat    301!
+https://www.im-abhinav.site/*      https://im-abhinav.site/:splat    301!
+
+# 3. SPA fallback (MUST be last and unforced so static assets & 301 rules match first)
+/*                                 /index.html                       200

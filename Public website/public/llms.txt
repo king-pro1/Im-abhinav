@@ -1,0 +1,34 @@
+# I am Abhinav — Abhinav Kumar Singh
+
+> Official developer portfolio, native Android software applications, published books, and full-stack AI engineering services by teenage software architect and author Abhinav Kumar Singh.
+
+## Core Navigation
+- [Home](https://im-abhinav.site/): Official portfolio, biography, featured projects, and tech overview.
+- [SVAIN AI Download](https://im-abhinav.site/svain-ai): Dedicated product & download page for SVAIN AI, a standalone Windows desktop workspace for local AI inference without external API keys.
+- [SVAIN AI Project Architecture](https://im-abhinav.site/projects/svain-ai): Engineering case study covering SVAIN AI runtime management and branded neural cores.
+- [Services & Pricing](https://im-abhinav.site/services): 31 transparently priced software engineering, AI chatbot, and workflow automation services starting from INR 4,750.
+- [Native Android Apps](https://im-abhinav.site/apps): Production Android APK downloads including Gallery Club, GameHub 2.0, and Balance Planner.
+- [Projects](https://im-abhinav.site/projects): Interactive sandboxes and web apps including Zoya AI, Era Browser, and Vive Link.
+- [Books & Publications](https://im-abhinav.site/books): Free open-access books FROM FAITH TO FACTS and NOT MARKS, I WROTE CODE.
+- [Engineering Blog & Journal](https://blog.im-abhinav.site/): Official publication covering software architecture, deep-dives into AI models, cross-platform systems, and philosophical essays.
+- [Technical Stack & Experience](https://im-abhinav.site/experience): Architecture timeline across TypeScript, React, Python ML, Kotlin Compose, WebRTC, and PostgreSQL.
+- [Verified Credentials & Awards](https://im-abhinav.site/achievements): Smart India Hackathon finalist certificate, DevPost awards, and Google Cloud Skill Badges.
+- [Contact & Dispatch](https://im-abhinav.site/contact): Direct WhatsApp (+91 74881 57384) and email (abhinavsin963@gmail.com) communication terminal.
+
+## Publications & Books
+- [FROM FAITH TO FACTS](https://im-abhinav.site/books): Philosophical memoir and critique investigating ancient scriptures, socio-religious history, and secular humanism.
+- [NOT MARKS, I WROTE CODE](https://im-abhinav.site/books): Autobiography chronicling self-taught software architecture, AI mastery, and indie software development.
+- [Official Engineering Journal](https://blog.im-abhinav.site/): Continuous research archive, technical commentary, and in-depth engineering dispatches by Abhinav Kumar Singh.
+- [Kotobee Digital Library - Book 169244](https://books.kotobee.com/library/#/library/book/169244): Free digital reader for FROM FAITH TO FACTS.
+- [Kotobee Digital Library - Book 166710](https://books.kotobee.com/library/#/library/book/166710): Free digital reader for NOT MARKS, I WROTE CODE.
+
+## Android Applications
+- [Gallery Club APK](https://im-abhinav.site/GalleryClub-v1.0.0.apk): Apple Photos inspired native Android gallery with 60/120 FPS Jetpack Compose UI and 100% offline privacy.
+- [GameHub 2.0 APK](https://im-abhinav.site/Game%20Hub2.0.apk): Frictionless 60FPS HTML5 instant gaming platform for Android.
+- [Balance Planner APK](https://im-abhinav.site/Balance%20Planner.apk): Native Kotlin productivity suite with offline Room database and routine tracking.
+
+## AI & Web Architectures
+- [SVAIN AI](https://im-abhinav.site/svain-ai): Standalone Windows desktop workspace (Small Versatile Adaptive Intelligence Network Artificial Intelligence, v1.0.0, 104.2 MB `.exe` at https://im-abhinav.site/downloads/SVAIN-AI-Setup-1.0.0.exe) for running Zoya Neural Core v3.5 (1B, 769 MB), SVAIN AI 2.14 (1B, 770 MB), and SVAIN AI 3.20 (1.7B, 1.01 GB) locally without API keys or terminal configuration. Official icon: https://im-abhinav.site/images/svain-ai-icon.png.
+- [Zoya AI](https://ai-zoya.netlify.app/): Conversational voice intelligence companion built with Google Gemini API models.
+- [Era Browser](https://erabrowser.netlify.app/): High-speed privacy browser with tab memory isolation saving up to 45% RAM.
+- [Vive Link](https://vivelink.netlify.app/): Ultra-low latency P2P WebRTC audio/video and synchronized YouTube watch party room.

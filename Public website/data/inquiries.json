@@ -1,0 +1,18 @@
+[
+  {
+    "id": "init-1",
+    "name": "Marcus Vance",
+    "email": "marcus.v@devpost-review.net",
+    "subject": "Vive Link WebRTC Architecture Review",
+    "message": "Hey Abhinav, excellent implementation of peer-to-peer WebRTC mesh and STUN/TURN traversal on Vive Link. The Devpost team was thoroughly impressed by your low latency numbers.",
+    "timestamp": "2026-12-06T14:23:05.054Z"
+  },
+  {
+    "id": "init-2",
+    "name": "Rohan Mukherjee",
+    "email": "rohan.m@android-dev.org",
+    "subject": "Gallery Club & Jetpack Compose",
+    "message": "Checked out your Gallery Club APK release. The iOS 18 Photos style frosted capsule dock and Coil 320x320 thumbnail downsampling work flawlessly at 120 FPS on OnePlus.",
+    "timestamp": "2026-12-06T15:23:05.054Z"
+  }
+]

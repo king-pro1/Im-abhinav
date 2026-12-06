@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+Public website/node_modules/
+
+# Build & Prerender Artifacts (regenerated via npm run build)
+dist/
+Public website/dist/
+*.tsbuildinfo
+
+# Oversized Binary (>100 MB GitHub limit — backed up via GitHub Releases v1.0.0)
+Public website/public/downloads/*.exe
+
+# Environment Variables & Local Secrets (never commit real credentials)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Editor, OS & Runtime Clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo

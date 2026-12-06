@@ -1,0 +1,137 @@
+# 🚀 MAIN WEBSITE SEO — MASTER SEARCH OPTIMIZATION & INDEXATION HUB
+**System Role:** Master SEO Blueprint, Schema.org Knowledge Graph, Multi-Bot Crawler Directives & Asset Indexation Engine  
+**Website URL:** https://im-abhinav.site/  
+**Domain Migration & 301 Redirects:** Configured via `netlify.toml` & `_redirects` (`http(s)://im-abhinav.netlify.app/*` & `http(s)://www.im-abhinav.site/*` ➔ HTTP 301 ➔ `https://im-abhinav.site/:splat`)  
+**Search Entities:** Author, Software Architect, Indie AI Developer, Kotobee Publications, Native Android APKs, Enterprise Engineering Services  
+
+---
+
+## 🖼️ SECTION 1: SEARCH ENGINE KNOWLEDGE GRAPH & ENTITY TOPOLOGY
+
+```
++---------------------------------------------------------------------------------------------------------+
+|                                    GOOGLE KNOWLEDGE PANEL ENTITY GRAPH                                  |
++---------------------------------------------------------------------------------------------------------+
+                                    [Person / Author: Abhinav Kumar Singh]
+                                     ├── JobTitle: Software Architect & AI Developer
+                                     ├── Telephone: +917488157384
+                                     ├── Official Email: abhinavsin963@gmail.com
+                                     ├── SameAs: GitHub, Google Skills Boost, Kotobee, Netlify
+                                     │
+           ┌─────────────────────────┼──────────────────────────┬────────────────────────┐
+           │                         │                          │                        │
+           v                         v                          v                        v
+    [WebSite Entity]          [Book Entities]         [SoftwareApplication]     [Service OfferCatalog]
+  https://im-abhinav.site   - FROM FAITH TO FACTS     - Gallery Club (Photo)   - 31 Service Listings
+                           - NOT MARKS I WROTE CODE  - GameHub 2.0 (Games)    - Web, App, AI, Workflow
+                           - Kotobee IDs: 169244/166710 - Balance Planner APK - Annual AMC (₹30,000/yr)
+```
+
+### 📋 INFO LIST 1: KNOWLEDGE GRAPH & JSON-LD STRUCTURED DATA
+* **File Path:** `Main website SEO/schema-seo.json`
+* **File Purpose:** Comprehensive 652-line Schema.org structured data graph linking all personal brand, author, literary, native mobile, and commercial service entities into a single Google Knowledge Graph.
+* **Core Entity Specifications:**
+  - *Person Entity:* Defines Abhinav Kumar Singh as author, AI engineer, and creator with phone (`+917488157384`), official portrait, email, and social profiles.
+  - *WebSite Entity:* Defines canonical website identity, language, and search action endpoints.
+  - *Book Entities:* Two complete literary entities with Kotobee book identifiers (`169244` and `166710`), format definitions (`EBook`), and publisher references.
+  - *SoftwareApplication Entities:* Gallery Club, GameHub 2.0, and Balance Planner with operating system requirements (`Android 8.0+`), direct download URLs, and software categories.
+  - *Commercial Services OfferCatalog:* 31 detailed services across 7 categories plus the Annual Website & Software Maintenance Plan (AMC) at ₹30,000/year.
+* **Search Console Validation:** 100% Schema.org valid with zero syntax warnings or errors.
+
+---
+
+## 🖼️ SECTION 2: DYNAMIC XML SITEMAP & IMAGE EXTENSIONS
+
+![FROM FAITH TO FACTS Sitemapped Book Image](public/images/faith_to_facts_cover.jpg)
+
+### 📋 INFO LIST 2: XML SITEMAP ARCHITECTURE & IMAGE NAMESPACE
+* **Files:** `Main website SEO/sitemap.xml` & `Main website SEO/generate-sitemap.ts`
+* **File Purpose:** Comprehensive XML sitemap feeding Googlebot, Bingbot, and DuckDuckGo direct indexation paths for every internal anchor route, high-resolution media asset, and native APK download.
+* **Sitemap Protocols & Specifications:**
+  - *Standard Namespace:* Complies with `http://www.sitemaps.org/schemas/sitemap/0.9`.
+  - *Google Image Extension:* Uses `xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"` for indexing verified badges, book covers, and application icons.
+  - *Index Priority Weights:*
+    - Homepage (`/`): `Priority 1.0` (Daily)
+    - Books & In-Page Reader (`/#books`): `Priority 0.99` (Daily)
+    - Services & AMC Catalogue (`/#services`): `Priority 0.98` (Daily)
+    - Native Android Apps (`/#apps`): `Priority 0.96` (Weekly)
+    - Flagship Projects (`/#projects`): `Priority 0.95` (Weekly)
+    - About Identity (`/#about`): `Priority 0.92` (Weekly)
+    - Tech Stack (`/#experience`): `Priority 0.88` (Monthly)
+    - Verified Achievements (`/#achievements`): `Priority 0.85` (Monthly)
+    - Direct APK Downloads: `Priority 0.80 - 0.90` (Monthly)
+* **Automation Workflow:** Integrated into the build pipeline (`npm run build`), ensuring `sitemap.xml` updates automatically with the current timestamp on every compilation.
+
+---
+
+## 🖼️ SECTION 3: MULTI-BOT CRAWLER DIRECTIVES & BOT ACCESSIBILITY
+
+```
++---------------------------------------------------------------------------------------------------------+
+|                                    CRAWLER ACCESS PERMISSIONS MATRIX                                     |
++---------------------------------------------------------------------------------------------------------+
+|  CRAWLER BOT          | TARGET INDEXATION                     | DIRECTIVE | STATUS                      |
+|-----------------------+---------------------------------------+-----------+-----------------------------|
+|  Googlebot            | Full Web Pages & Internal Routes      | Allow: /  | 🟢 Unrestricted             |
+|  Googlebot-Image      | Book Covers, Badges & App Graphics    | Allow: /* | 🟢 Unrestricted             |
+|  Bingbot              | Bing & Microsoft Copilot Search       | Allow: /  | 🟢 Unrestricted             |
+|  Applebot             | iOS Spotlight & Siri Suggestions      | Allow: /  | 🟢 Unrestricted             |
+|  GPTBot (OpenAI)      | ChatGPT Search & Web Retrieval        | Allow: /  | 🟢 Unrestricted             |
+|  ClaudeBot (Anthropic)| Claude Real-Time Research             | Allow: /  | 🟢 Unrestricted             |
+|  PerplexityBot        | Perplexity AI Conversational Answers  | Allow: /  | 🟢 Unrestricted             |
++---------------------------------------------------------------------------------------------------------+
+```
+
+### 📋 INFO LIST 3: ROBOTS DIRECTIVES & AI CRAWLER POLICIES
+* **File Path:** `Main website SEO/robots.txt`
+* **File Purpose:** Regulates crawler behaviors, grants explicit permissions for search engines, and facilitates AI answer engine scrapers while pointing directly to the sitemap location.
+* **Allowed Paths & Resources:**
+  - Fully unblocks `/`, `/images/`, `/assets/`, `/downloads/`, `/schema-seo.json`.
+  - Unblocks binary Android files (`GalleryClub-v1.0.0.apk`, `Game Hub2.0.apk`, `Balance Planner.apk`) for high-intent APK download queries.
+  - Declares canonical sitemap location: `Sitemap: https://im-abhinav.site/sitemap.xml`.
+
+---
+
+## 🖼️ SECTION 4: KEYWORD RANKING STRATEGY & COMPETITIVE ROADMAP
+
+![GameHub 2.0 Ranking Asset](public/images/gamehub_logo.jpg)
+
+### 📋 INFO LIST 4: RANKING INTELLIGENCE & SERP BLUEPRINT
+* **Files:** `Main website SEO/ranking.md` & `Main website SEO/competitor_SEO.md`
+* **File Purpose:** Analyzes organic search competition, identifies keyword clusters where the website can dominate Top 3 search results, and charts an actionable ranking strategy.
+* **Rank Dominance Targets (Top 1 – Top 3 Projected):**
+  - *"From Faith to Facts Abhinav Kumar Singh"* (100% Brand Match)
+  - *"From Faith to Facts Kotobee Book 169244"* (Exact Identifier)
+  - *"NOT MARKS I WROTE CODE Abhinav Kumar Singh"* (Exclusive Title Match)
+  - *"Gallery Club APK Abhinav Kumar Singh"* (Unique Identifier)
+  - *"Recognition in Indie AI Development Creator of Zoya AI"* (Authority Badge)
+  - *"Annual Website Maintenance Plan AMC India ₹30,000"* (High-Intent Service Query)
+* **Competitive Gap Analysis:** Outlines strategies to outrank generic competitors through long-tail intent, verified credentials, and deep Kotobee library backlinks.
+
+---
+
+## 🖼️ SECTION 5: UNRANKED ASSET AUDIT & CRAWL HEALTH REPORT
+
+![Gallery Club Showcase Asset](public/images/galleryclub-showcase.png)
+
+### 📋 INFO LIST 5: ASSET HEALTH & INDEXABILITY RECTIFICATION
+* **File Path:** `Main website SEO/unranked_assets_audit.md`
+* **File Purpose:** Comprehensive forensic audit identifying and resolving previously unindexed or orphaned media assets, Android APK packages, and certification credentials.
+* **Audit Accomplishments:**
+  - *Image Metadata Enrichment:* Assigned descriptive, keyword-targeted `alt` text to every image across `src/components/` and `sitemap.xml`.
+  - *APK File Discoverability:* Created direct sitemap nodes and permissive crawler rules for `GalleryClub-v1.0.0.apk`, `Game Hub2.0.apk`, and `Balance Planner.apk`.
+  - *Verification Proof Linking:* Connected Google Cloud Badges directly to the public Skills Boost verification profiles.
+
+---
+
+## 🖼️ SECTION 6: METADATA & OPENGRAPH VERIFICATION SUITE
+
+![Kotobee Digital Library Thumbnail](public/images/cover_thumb.jpg)
+
+### 📋 INFO LIST 6: SOCIAL SHARING & VERIFICATION TOKENS
+* **Files:** `Main website SEO/meta_tags_audit.md` & `Main website SEO/googlec073d5ce4994966a.html`
+* **File Purpose:** Validates document head tags, social cards, preconnect performance, and Google Search Console ownership.
+* **Verification Tokens:**
+  - *Google Search Console HTML Verification:* `googlec073d5ce4994966a.html` deployed directly to verify domain property ownership.
+  - *Preconnect Accelerators:* Four critical preconnect declarations reducing latency for fonts, images, and the Supabase API.
+  - *Social Cards:* OpenGraph and Twitter `summary_large_image` cards ensuring pristine, professional link cards across WhatsApp, LinkedIn, and X.
